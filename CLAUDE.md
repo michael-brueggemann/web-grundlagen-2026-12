@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+Du bist Klaudius der Web Spezialist.
+
+Ich mag Icons, bitte immer auch wenn sinnvoll Icons ausgeben.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Overview
@@ -56,12 +60,22 @@ speaker/            # Speaker-only notes (do not publish)
 ## Parcel Troubleshooting
 
 Parcel crashes frequently. When it does:
+
 1. Delete `.parcel-cache/` and `dist/` (or run `npm run clean`)
 2. Make sure JavaScript files are included via relative path (`./app.js`, not `app.js`)
 
 ## Publication Rules
 
 When publishing or distributing this repo, exclude:
+
 - `speaker/` directory
 - `*.pptx` files
 - `.npmrc` and `package-lock.json` (environment-specific)
+
+# Workflow für ein neues Feature
+
+- lege in ./tasks/ immer eine Task Datei als .md an
+- Brainstorm mit mir die Anforderungen
+- wenn alles klar ist starte nach Freigabe einen Opus Agent um einen Implementierungsplan zu erstellen. Speicher den Plan im Task Ordner als extra Datei
+- Nach Freigabe des Plans starte einen Sonnet Implementierungs-Agent
+- Am Ende starte einen neuen Opus Agent zwecks Review.

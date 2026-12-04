@@ -26,10 +26,11 @@ slides/*.pptx
 # ignore all solutions, remove these entries if you want to commit the solutions
 # html-css/exercise-*
 # javascript/*/solution*
-javascript/exercise-17-js/
+# javascript/exercise-17-js/
 
 html-css/_work/
 javascript/_work/
+tasks/
 
 # hide html-css solutions:
 # html-css/exercise-03/
@@ -64,4 +65,4 @@ javascript/05*/solution-1/
 javascript/05*/solution-2/
 javascript/05*/solution-3/
 javascript/05*/solution-4/
-javascript/exercise-17-js/
+# javascript/exercise-17-js/
